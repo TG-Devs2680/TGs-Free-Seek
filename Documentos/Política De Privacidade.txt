@@ -1,0 +1,39 @@
+POLÍTICA DE PRIVACIDADE DO TG'S FREE-SEEK
+Última Atualização: 29/12/2026
+
+1. RESUMO
+A IA Roda No Seu PC. Sem Conta, Suas Conversas Não Saem Dele. Se Você Criar Uma Conta, Uma Cópia Trancada Com A Sua Senha Fica Na Nossa Nuvem, Pra Aparecer Nos Seus Outros Aparelhos. O Titular Não Tem Como Abrir Essa Cópia. Não Há Anúncios, Rastreamento Nem Relatórios De Uso.
+
+2. O QUE FICA GUARDADO NO SEU PC, NA PASTA "DADOS"
+- Conversas, Aparelhos Liberados, Preferências Do Chat E O Necessário Pra Continuar Na Sua Conta, Criptografados Pelo Windows Pro Seu Usuário.
+- Um Arquivo Que Confere A Chave De Acesso. A Chave Em Si Não Fica Guardada.
+- Preferências Do Programa E Um Registro Técnico (Horários, Erros E Endereços Da Sua Rede Local), Sem O Conteúdo Das Conversas.
+Celulares E Outros PCs Que Você Conectar Também Guardam Uma Cópia Das Conversas No Navegador Deles, Sem Criptografia Do Programa.
+
+3. CONTA NA NUVEM (OPCIONAL)
+Só Existe Se Você Criar. O Servidor É Da Cloudflare E Pode Ficar Fora Do Brasil. Lá Ficam:
+- Um Código Embaralhado Do Seu Email E Outro Da Sua Senha. O Email E A Senha Em Si Nunca São Enviados.
+- A Chave Das Conversas E As Conversas Da Conta, Trancadas No Seu PC Antes De Sair (AES-256). O Servidor Vê Só O Tamanho, A Quantidade E Quando Mudaram.
+- A Data De Criação Da Conta, As Sessões Abertas (Saem Após 180 Dias Sem Uso) E, Por Pouco Tempo, Um Código Embaralhado Do Endereço De Internet, Pra Barrar Quem Tenta Adivinhar Senhas.
+Usamos Isso Só Pra Sua Conta Funcionar. Não Vendemos Nem Compartilhamos. A Cloudflare Vê O Seu Endereço De Internet Ao Receber A Ligação.
+Apagar: Apagou A Conversa No Programa, O Conteúdo Sai Da Nuvem; Fica Só Um Marcador Vazio, Que Avisa Os Seus Outros Aparelhos. "Apagar A Conta", Em Ajustes, Remove Tudo Da Conta. Cópias De Segurança Automáticas Da Cloudflare, Ainda Trancadas, Somem Em Até 7 Dias.
+Perdeu A Senha E O Código De Recuperação? Ninguém Consegue Abrir A Conta, Nem O Titular.
+
+4. QUANDO O PROGRAMA USA A INTERNET
+- Atualizações E Modelos: O GitHub E, No Caso Dos Modelos, O Hugging Face Recebem O Seu Endereço De Internet Quando O Programa Procura Ou Baixa Algo.
+- Conta Na Nuvem: Só Se Você Criar Uma.
+- Pesquisa Na Internet: Só Quando Você Liga. O Texto Da Pergunta Vai Pro Buscador Usado Pelo KoboldCPP E Os Sites Encontrados São Visitados.
+- A Janela Usa O WebView2, Da Microsoft, Que Segue A Política De Privacidade Dela.
+Esses Serviços Seguem As Próprias Políticas.
+
+5. ACESSO PELO WI-FI
+Vem Desligado. Ligado, Só Entra Quem Está Na Rede Local E Tem A Chave. O Que O Aparelho E O PC Trocam, Inclusive A Senha Da Conta Se Você Digitar No Celular, Passa Pela Sua Rede Sem Criptografia Extra Além Da Do Próprio Wi-Fi: Use Só Em Redes De Confiança.
+
+6. SEUS DIREITOS (LGPD, LEI 13.709/2018)
+Você Pode Ver, Exportar E Apagar Tudo Pelo Próprio Programa, Em Ajustes. "Apagar A Conta" Limpa A Nuvem. "Criar Chave Nova E Apagar Tudo" Limpa Este PC, Mas Não A Nuvem.
+
+7. DESINSTALAÇÃO
+O Desinstalador Pergunta Se Você Quer Apagar Também As Conversas E Os Modelos Deste PC. Pra Apagar Também A Nuvem, Use "Apagar A Conta" Antes.
+
+8. CONTATO
+Pela Página Do Projeto: https://github.com/TG-Devs2680/TGs-Free-Seek

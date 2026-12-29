@@ -1,0 +1,38 @@
+TERMOS DE USO DO TG'S FREE-SEEK
+Última Atualização: 29/12/2026
+
+1. O QUE É
+Um Chat De Inteligência Artificial Que Roda No Seu Próprio PC. O Titular É TG's Studios.
+
+2. A IA PODE ERRAR
+As Respostas São Criadas Por Um Modelo De Linguagem E Podem Estar Erradas, Incompletas Ou Desatualizadas. Confira O Que For Importante. Não Use Como Substituto De Médico, Advogado, Contador Ou Outro Profissional.
+
+3. SUA CHAVE DE ACESSO
+No Primeiro Uso O Programa Cria Uma Chave Aleatória E Mostra Uma Vez Só. Quem Tem A Chave E Está Na Mesma Rede Consegue Entrar. Guarde Bem. Ninguém, Nem O Titular, Consegue Recuperar Uma Chave Perdida: Dá Pra Criar Outra, Mas Isso Apaga As Conversas E Aparelhos Guardados No PC. O Que Está Na Sua Conta Da Nuvem Continua Lá.
+
+4. CONTA NA NUVEM (OPCIONAL)
+A Conta Guarda Uma Cópia Trancada Das Suas Conversas, Com Limite De 40 MB. Só A Sua Senha Ou O Seu Código De Recuperação Abrem. Se Perder Os Dois, As Conversas Da Nuvem Não Têm Volta. Use Um Email Seu. O Serviço É Grátis, Pode Ficar Fora Do Ar, Mudar De Limite Ou Acabar; Se Acabar, As Conversas Continuam No Seu PC. Guarde Backups Do Que For Importante. É Proibido Atacar, Sobrecarregar Ou Tentar Entrar Na Conta De Outra Pessoa.
+
+5. OUTROS APARELHOS
+O Acesso Pelo Wi-Fi Vem Desligado. Ao Ligar, Use Só Em Redes De Confiança E Nunca Abra A Porta Do Programa Pra Internet No Roteador.
+
+6. O QUE NÃO PODE
+Usar O Programa Ou A Conta Pra Cometer Crimes, Prejudicar Pessoas, Violar Direitos De Terceiros Ou As Licenças Dos Modelos De IA. Você É Responsável Pelo Que Pede E Pelo Uso Que Faz Das Respostas.
+
+7. ATUALIZAÇÕES
+O Programa Procura Atualizações E, Com A Opção "Atualizar Sozinho" Ligada (Padrão), Baixa E Instala Sozinho. Só Aceita Versões Assinadas Pelo Titular. Você Pode Desligar Em Ajustes, Atualizações. Suas Conversas E Modelos Não São Tocados.
+
+8. MODELOS DE IA
+São Baixados Só Quando Você Pede. Cada Um Tem A Própria Licença, Mostrada Antes De Baixar E Listada Em "Terceiros.txt". Baixar Um Modelo Significa Aceitar A Licença Dele.
+
+9. IDADE
+Menores De 18 Anos Devem Usar Com A Autorização E O Acompanhamento Dos Responsáveis.
+
+10. GARANTIA
+O Programa É Fornecido Como Está, Sem Garantia De Funcionar Em Todo PC. Na Medida Permitida Pela Lei, O Titular Não Responde Por Perdas Causadas Por Uso Indevido, Perda Da Chave, Da Senha Ou Do Código, Respostas Da IA Ou Falhas De Terceiros. Nada Aqui Tira Direitos Que A Lei Garante Ao Consumidor.
+
+11. DESINSTALAÇÃO E MUDANÇAS
+Você Pode Desinstalar Quando Quiser E Escolher Se Apaga Também As Conversas E Os Modelos. Se Estes Termos Mudarem, A Versão Nova Traz O Texto Atualizado Na Pasta "Documentos" Do Programa.
+
+12. LEI
+Valem As Leis Do Brasil.

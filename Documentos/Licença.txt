@@ -1,0 +1,29 @@
+﻿LICENÇA PROPRIETÁRIA DO TG'S FREE-SEEK
+Copyright (c) 2026 TG's Studios (https://github.com/TG-Devs2680). Todos Os Direitos Reservados.
+
+1. DONO
+O Nome TG's Free-Seek, O Programa, O Código-Fonte, O Visual, Os Textos E Os Arquivos Próprios Dele Pertencem Somente Ao Titular Acima. Você Recebe Uma Permissão De Uso, Não A Propriedade.
+
+2. O QUE VOCÊ PODE FAZER
+Instalar E Usar O Programa De Graça, Nos Seus PCs, Pra Uso Pessoal. O Que Você Escreve E As Respostas Que Recebe São Seus, Respeitada A Licença Do Modelo De IA Usado.
+
+3. O QUE NÃO PODE, SEM AUTORIZAÇÃO ESCRITA DO TITULAR
+a) Vender, Alugar, Sublicenciar Ou Redistribuir O Programa, Inteiro Ou Em Partes;
+b) Copiar O Código Ou O Visual Pra Outro Produto, Ou Criar Obras Derivadas;
+c) Publicar Versões Modificadas, Ou Apresentar O Programa Como Seu;
+d) Remover Avisos De Autoria, Ou Burlar A Chave De Acesso E A Assinatura Das Atualizações;
+e) Usar O Nome Ou A Marca Do Programa Em Outro Produto.
+
+4. CÓDIGO VISÍVEL NÃO É CÓDIGO LIVRE
+O Repositório Público Existe Pra Transparência E Entrega Das Atualizações. Ver O Código No GitHub Não Dá Nenhuma Licença Além Do Item 2 E Do Que Os Termos Do Próprio GitHub Exigem.
+
+5. PARTES DE TERCEIROS
+O Motor KoboldCPP (AGPL-3.0), O Python, O pypdf, O .NET, O Windows App SDK, O WebView2 E Os Modelos De IA Não São Do Titular E Seguem As Licenças Deles, Listadas Em "Terceiros.txt". Nada Nesta Licença Limita Os Direitos Que Essas Licenças Dão A Você Sobre Essas Partes.
+
+6. FIM DA PERMISSÃO
+Descumprir O Item 3 Encerra A Permissão De Uso Na Hora, E O Titular Pode Buscar As Medidas Previstas Em Lei.
+
+7. SEM GARANTIA
+O Programa É Fornecido "Como Está", Na Medida Permitida Pela Lei. Nada Aqui Tira Direitos Que A Lei Garante Ao Consumidor.
+
+Regida Pelas Leis Do Brasil, Inclusive A Lei 9.609/1998 (Software) E A Lei 9.610/1998 (Direitos Autorais).

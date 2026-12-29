@@ -1,0 +1,14 @@
+﻿PROGRAMAS E MODELOS DE TERCEIROS USADOS PELO TG'S FREE-SEEK
+
+KoboldCPP 1.124.2 (Motor Da IA) - AGPL-3.0
+  Programa Separado, Na Pasta "Programa\Motor Da IA\KoboldCPP-v1.124.2_Sob-Medida", Com A Licença Completa Em LICENSE.md.
+  Você Pode Trocar Ou Modificar Esse Motor, Como A AGPL Garante.
+  Código-Fonte: https://github.com/LostRuins/koboldcpp (Tag v1.124.2). Compilado Com W64devkit 2.11.0: make koboldcpp_default.
+Python 3.12 - PSF License. Licença Em "Programa\Python\LICENSE.txt".
+PyPDF 7.1.1 - BSD-3-Clause. Licença Em "Programa\Site\Bibliotecas\PyPDF-v7.1.1_Dist-Info". https://github.com/py-pdf/pypdf
+.NET 10 - MIT. Windows App SDK E WebView2 - Licenças Da Microsoft.
+
+MODELOS (Baixados Só Quando Você Pede)
+Gemma 4 (Google) - Apache-2.0. Páginas Oficiais: https://huggingface.co/google
+GPT-OSS 20B (OpenAI) - Apache-2.0. Convertido Por ggml-org: https://huggingface.co/ggml-org/gpt-oss-20b-GGUF
+Qwen3-VL (Alibaba) - Apache-2.0
